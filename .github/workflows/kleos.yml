@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: kleos
@@ -15,6 +15,9 @@ concurrency:
 jobs:
   cards:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # commits the cards
     steps:
       - uses: actions/checkout@v7
       - uses: garysassano/kleos@main
