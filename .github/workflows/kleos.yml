@@ -26,5 +26,12 @@ jobs:
             D01
             A05 owners=no repos=3
           pr-outcomes: none # PRs as one number, no merged or open split
+          default-ecosystems: false
           ecosystems: |
+            AWS: ^(aws|awslabs|aws-.*|amazon-.*)$
             jdx: ^jdx$
+            OpenTelemetry: ^open-telemetry$
+            Anomaly: ^anomalyco$
+            HashiCorp: ^hashicorp$
+            Microsoft: ^(microsoft|Azure)$
+            GitHub: ^(github|actions|integrations)$
